@@ -1046,6 +1046,16 @@
     ]
   },
   {
+    "id": 697,
+    "title": "Degree of an Array",
+    "title_slug": "degree-of-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 746,
     "title": "Min Cost Climbing Stairs",
     "title_slug": "min-cost-climbing-stairs",
