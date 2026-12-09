@@ -1739,6 +1739,16 @@
     ]
   },
   {
+    "id": 3884,
+    "title": "First Matching Character From Both Ends",
+    "title_slug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "skills": [
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 3903,
     "title": "Smallest Stable Index I",
     "title_slug": "smallest-stable-index-i",

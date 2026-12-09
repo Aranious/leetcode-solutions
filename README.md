@@ -168,6 +168,7 @@
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii) | Medium | `Math` |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | Easy | `Array` `Math` |
 | 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii) | Medium | `Array` `Math` |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | Easy | `String` `Two Pointers` |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | Easy | `Array` `Prefix Sum` |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii) | Medium | `Array` `Prefix Sum` |
 | 4078 | [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum) | Easy |  |
