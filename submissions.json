@@ -203,6 +203,16 @@
     ]
   },
   {
+    "id": 24,
+    "title": "Swap Nodes in Pairs",
+    "title_slug": "swap-nodes-in-pairs",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  {
     "id": 26,
     "title": "Remove Duplicates from Sorted Array",
     "title_slug": "remove-duplicates-from-sorted-array",
