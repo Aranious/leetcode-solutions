@@ -1401,6 +1401,17 @@
     ]
   },
   {
+    "id": 2295,
+    "title": "Replace Elements in an Array",
+    "title_slug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2409,
     "title": "Count Days Spent Together",
     "title_slug": "count-days-spent-together",
