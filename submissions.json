@@ -1746,6 +1746,21 @@
     ]
   },
   {
+    "id": 3507,
+    "title": "Minimum Pair Removal to Sort Array I",
+    "title_slug": "minimum-pair-removal-to-sort-array-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Doubly-Linked List",
+      "Hash Table",
+      "Heap (Priority Queue)",
+      "Linked List",
+      "Ordered Set",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3536,
     "title": "Maximum Product of Two Digits",
     "title_slug": "maximum-product-of-two-digits",
