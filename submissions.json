@@ -1175,6 +1175,17 @@
     ]
   },
   {
+    "id": 848,
+    "title": "Shifting Letters",
+    "title_slug": "shifting-letters",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Prefix Sum",
+      "String"
+    ]
+  },
+  {
     "id": 921,
     "title": "Minimum Add to Make Parentheses Valid",
     "title_slug": "minimum-add-to-make-parentheses-valid",
