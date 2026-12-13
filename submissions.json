@@ -674,6 +674,17 @@
     ]
   },
   {
+    "id": 160,
+    "title": "Intersection of Two Linked Lists",
+    "title_slug": "intersection-of-two-linked-lists",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 167,
     "title": "Two Sum II - Input Array Is Sorted",
     "title_slug": "two-sum-ii-input-array-is-sorted",
