@@ -290,6 +290,17 @@
     ]
   },
   {
+    "id": 30,
+    "title": "Substring with Concatenation of All Words",
+    "title_slug": "substring-with-concatenation-of-all-words",
+    "difficulty": "Hard",
+    "skills": [
+      "Hash Table",
+      "Sliding Window",
+      "String"
+    ]
+  },
+  {
     "id": 31,
     "title": "Next Permutation",
     "title_slug": "next-permutation",
