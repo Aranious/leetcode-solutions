@@ -470,6 +470,16 @@
     ]
   },
   {
+    "id": 82,
+    "title": "Remove Duplicates from Sorted List II",
+    "title_slug": "remove-duplicates-from-sorted-list-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 83,
     "title": "Remove Duplicates from Sorted List",
     "title_slug": "remove-duplicates-from-sorted-list",
