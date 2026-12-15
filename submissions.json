@@ -589,6 +589,19 @@
     ]
   },
   {
+    "id": 109,
+    "title": "Convert Sorted List to Binary Search Tree",
+    "title_slug": "convert-sorted-list-to-binary-search-tree",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search Tree",
+      "Binary Tree",
+      "Divide and Conquer",
+      "Linked List",
+      "Tree"
+    ]
+  },
+  {
     "id": 110,
     "title": "Balanced Binary Tree",
     "title_slug": "balanced-binary-tree",
