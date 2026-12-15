@@ -519,6 +519,15 @@
     ]
   },
   {
+    "id": 92,
+    "title": "Reverse Linked List II",
+    "title_slug": "reverse-linked-list-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List"
+    ]
+  },
+  {
     "id": 94,
     "title": "Binary Tree Inorder Traversal",
     "title_slug": "binary-tree-inorder-traversal",
